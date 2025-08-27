@@ -1,0 +1,41 @@
+<%- include("include/style.ejs") %>
+<body>
+    <div id="proInfo">
+        <div id="profile">
+            <img src="<%= data.profile %>" alt="profile">
+        </div>
+        <div id="side">
+            <div id="nameI">
+                <h2><%= data.name %></h2> <button>Edit Profile</button> 
+                <button>View archive</button>
+            </div>
+            <div id="follow">
+                <div id="post">
+                    <h3><%= data.posts.length %><h4>Posts</h4></h3>
+                </div>
+                <div id="f">
+                    <h3><%= data.followers %><h4>followers</h4></h3>
+                </div>
+                <div id="z">
+                    <h3><%= data.following %><h4>following</h4></h3>
+                </div>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <div id="container">
+        <h1>Posts!</h1>
+        <% for(let post of data.posts){ %>
+            <div id="pCon">
+                <div id="imgc">
+                    <img src="<%= post.image %>" alt="some image">
+                </div>
+                <div id="lik">
+                    <h5> Likes :<%= post.likes %></h5>
+                    <h5> Comments :<%= post.comments %></h5>
+                </div>
+            </div>
+        <% } %>
+    </div>
+</body>
+</html>

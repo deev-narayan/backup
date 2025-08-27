@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    overflow: hidden;
+}
+.ani{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+#f{
+    height: 200px;
+    width: 200px;
+    background: linear-gradient(violet,red);
+    z-index: 7;
+    transform-origin:0 0;
+    animation: rota 1s ease-in infinite alternate-reverse forwards;
+}
+#s{
+    height: 250px;
+    width: 250px;
+    background: linear-gradient(indigo,orange);
+    z-index: 6;
+    transform-origin:0 0;
+    animation: rota 1.4s ease-in infinite alternate-reverse forwards;
+}
+#t{
+    height: 300px;
+    width: 300px;
+    background:linear-gradient(blue,yellow);
+    z-index: 5;
+    transform-origin:0 0;
+    animation: rota 2s ease-in infinite alternate-reverse forwards;
+}
+#fo{
+    height: 350px;
+    width: 350px;
+    background: linear-gradient(green,yellow);
+    z-index: 4;
+    transform-origin:0 0;
+    animation: rota 3s ease-in infinite alternate-reverse forwards;
+}
+#p{
+    height: 400px;
+    width: 400px;
+    background: linear-gradient(yellow,blue);
+    z-index: 3;
+    transform-origin:0 0;
+    animation: rota 2.4s ease-in infinite alternate-reverse forwards;
+}
+#h{
+    height: 450px;
+    width: 450px;
+    background:linear-gradient(orange,indigo);
+    z-index: 2;
+    transform-origin:0 0;
+    animation: rota 3.5s ease-in infinite alternate-reverse forwards;
+}
+#se{
+    height: 500px;
+    width: 500px;
+    background: linear-gradient(red,violet);
+    z-index: 1;
+    transform-origin:0 0;
+    animation: rota 1.5s ease-in infinite alternate-reverse forwards;
+}
+@keyframes rota {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}

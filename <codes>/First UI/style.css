@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}  
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+#main{
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+#left{
+    color: #fff;
+    overflow: hidden;
+    position: relative;
+    width: 50%;
+}
+#right{
+    overflow: hidden;
+    position: relative;
+    width: 50%;
+    height: 100%;
+}
+#left img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation-name: roti;
+    animation-duration: 1s;
+}
+#right img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#nav{
+    padding: 10px 1.75rem;
+    width: 100%;
+    z-index: 9999999;
+    position: absolute;
+    display: flex;
+    opacity: 0;
+    align-items: center;
+    justify-content: space-between;
+    animation-name: nmov;
+    animation-delay: 1s;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-timing-function: cubic-bezier(0.19, 1, 0.22, 1);
+}
+#over{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    background: linear-gradient(transparent 80%,black);
+    animation-name: dis;
+    animation-delay: 1s;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+}
+#nav i {
+    font-size: 1.75rem;
+}
+#sal{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: #000;
+    z-index: 8888;
+    animation-name: salm;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+}
+#loco{
+    position: absolute;
+    text-transform: uppercase;
+    z-index: 6;
+    font-size: 6rem;
+    color: #fff;
+    text-align: right;
+    bottom: 1.5rem;
+    right: 2rem;
+    bottom: 0;
+    animation-name: bc;
+    animation-delay: 1s;
+    animation-duration: 2s;
+    animation-timing-function: cubic-bezier(0.19, 1, 0.22, 1);
+    animation-fill-mode: backwards;
+}
+#timg{
+    position: absolute;
+    top: -5%;
+    right: 20%;
+    height: 35%;
+    width: 27%;
+}
+#timg>img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    animation-name: move;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+}
+#cimg{
+    position: absolute;
+    top: 32%;
+    left: 10%;
+    transform: translate(-50%,-50%);
+    height: 35%;
+    width: 27%;
+    background: url(https://plus.unsplash.com/premium_photo-1723489270407-d389332c8e02?q=80&w=1760&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    animation-name: move;
+    animation-duration: .5s;
+    animation-fill-mode: forwards;
+}
+#bimg{
+    position: absolute;
+    bottom: -5%;
+    right: 20%;
+    height: 35%;
+    width: 27%;
+    background: url(https://images.unsplash.com/photo-1664631120789-dc4748e3a9f3?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    animation-name: move;
+    animation-duration: .75s;
+    animation-fill-mode: forwards;
+}
+#over2{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(-90deg,transparent,rgba(0, 0, 0, 0.863));
+}
+#right>h1{
+    color: #000;
+    position: absolute;
+    transform: rotate(-90deg);
+    right: -10%;
+    top: 35%;
+    font-size: 2.5rem;
+}
+
+@keyframes move {
+    0%{
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+@keyframes roti {
+    0%{
+        transform: rotate(30deg) scale(1.8);
+    }
+    100%{
+        transform: rotate(0) scale(1);
+    }
+}
+@keyframes salm {
+    0%{
+        right: 0%;
+        opacity: 1;
+    }
+    100%{
+        right: 100%;
+        opacity: 0;
+    }
+}
+@keyframes bc {
+    0%{
+        transform: translateY(100%);
+    }
+    100%{
+        transform: translateY(0);
+    }
+}
+@keyframes dis {
+    0%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    }
+}
+@keyframes nmov {
+    0%{
+        transform: translateY(-100%);
+    }
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+}

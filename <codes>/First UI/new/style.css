@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: serif;
+}
+html{
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+body{
+    height: 100%;
+    width: 100%;
+}
+.bdy{
+    transition: 1.5s;
+    transform: translateX(-100%);
+}
+.cdy{
+    transition: 1.5s;
+    transform: translateX(0);
+}
+#main{
+    height: 100%;
+    width: 200vw;
+    /* background-color: #000; */
+    background: linear-gradient(black,#dadada);
+}
+#center{
+    height: 1310px;
+    width: 1310px;
+    border-radius: 50%;
+    background: linear-gradient(black 50%,silver);
+    transform: rotate(70deg);
+    position: absolute;
+    top: -80%;
+    left: 55%;
+    box-shadow: 0 0 800px white;
+}
+#left{
+    z-index: 8;
+    height: 400px;
+    width: 325px;
+    height: 400px;
+    width: 325px;
+    background: linear-gradient(-285deg,#414141,#a3a3a3);
+    -webkit-box-reflect: below 1px 
+    linear-gradient(transparent 80%, #0005);
+    position: absolute;
+    top: 50%;
+    left: 30%;
+    transform: translate(-50%,-50%);
+    border-radius: 18px;
+    padding: 1.75rem;
+    align-items: center;
+}
+#right{
+    z-index: 8;
+    height: 400px;
+    width: 325px;
+    background: linear-gradient(285deg,#414141,#a3a3a3);
+    -webkit-box-reflect: below 1px 
+    linear-gradient(transparent 80%, #0005);
+    position: absolute;
+    top: 50%;
+    right: -90%;
+    transform: translate(-50%,-50%);
+    border-radius: 18px;
+    padding: 1.75rem;
+    align-items: center;
+}
+#left>h1{
+    text-align: center;
+    text-decoration: underline;
+    margin-bottom: 2.5rem;
+    margin-top: 2rem;
+    color: #fff;
+}
+#left>input{
+    border: none;
+    outline: none;
+    border-bottom: 1px solid silver;
+    padding-top: .4rem;
+    align-self: center;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+    width: 100%;
+    background: transparent;
+    color: #fff;
+}
+#left>input::placeholder{
+    color: white;
+    background-color: transparent;
+}
+#left>button{
+    margin-left: 12%;
+    border: none;
+    border-radius: 5px;
+    padding: .5rem;
+    margin-right: 12%;
+    margin-bottom: 1.5rem;
+    margin-top: .4rem;
+    background-color: #00000021;
+    font-weight: 900;
+    color: #fff;
+}
+#left>button:hover{
+    background-color: #000;
+    color: #fff;
+}
+#right>button:hover{
+    background-color: #000;
+    color: #fff;
+}
+#left>h6{
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    bottom: 10px;
+    color: #fff;
+    font-size: 1rem;
+}
+#right>h1{
+    text-align: center;
+    text-decoration: underline;
+    margin-bottom: 2.5rem;
+    margin-top: 2rem;
+    color: #fff;
+}
+#right>input{
+    border: none;
+    outline: none;
+    border-bottom: 1px solid silver;
+    padding-top: .4rem;
+    align-self: center;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+    width: 100%;
+    background: transparent;
+    color: #fff;
+}
+#right>button{
+    margin-left: 12%;
+    border: none;
+    border-radius: 5px;
+    padding: .5rem;
+    margin-right: 12%;
+    margin-bottom: 1.5rem;
+    margin-top: .4rem;
+    color: #fff;
+    background-color: #00000021;
+    font-weight: 900;
+}
+#right>h6{
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    bottom: 10px;
+    color: #fff;
+    font-size: 1rem;
+}
+#right>input::placeholder{
+    color: white;
+    background-color: transparent;
+}
+.rot{
+    animation: rota 2s normal forwards;
+}
+.rrot{
+    animation: rotr 2s normal forwards;
+}
+@keyframes rota {
+    0%{
+        transform: rotate(70deg);
+    }
+    100%{
+        transform: rotate(-30deg);
+    }
+}
+@keyframes rotr {
+    0%{
+        transform: rotate(-30deg);
+    }
+    100%{
+        transform: rotate(70deg);
+    }
+}
